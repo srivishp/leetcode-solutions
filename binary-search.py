@@ -4,8 +4,6 @@ class Solution:
 
         r = len(nums) - 1
 
-        m = (l + r) / 2
-
         while l <= r:
             # Using // will give an integer but using just / will give a float
             m = (l + r) // 2
