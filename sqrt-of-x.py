@@ -4,7 +4,7 @@ class Solution:
         r = x
         m = 0
         # Using a result variable so that we can assign m to it if needed
-        # For flexibility, instead of returning m because it changes on each pass
+        # We cannot always return m because it changes on each pass
         result = 0
 
         if x < 2:
