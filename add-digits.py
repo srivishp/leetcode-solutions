@@ -16,3 +16,11 @@ class Solution:
             # Hence we need to re-introduce num here, outside the inner while loop
             num = final
         return final
+
+        # ANOTHER GOATED SOLUTION USING BASE 9
+        # This works because all the numbers are base 10
+        # If we remove 1 and take a remainder then add 1 we get total of digits
+        # Do homework on logs and bases
+        # if num == 0:
+        #     return num
+        # return 1 + (num -1) % 9
