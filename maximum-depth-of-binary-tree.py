@@ -9,7 +9,7 @@ class Solution:
         # Base case, if root is null then there is no tree and the depth is 0
         if root == None:
             return 0
-        # Using DFS. We are going to use recursion as the first method.
+        # Using DFS and recursion.
         """
         # root.left / root.right are just memory addresses to the child nodes.
         
