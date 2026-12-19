@@ -14,7 +14,9 @@ class Solution:
         IN-ORDER TRAVERSAL (Left>Root>Right)
         POST-ORDER TRAVERSAL (Left>Right>Root)
         
-        In the code below, everytime we reach the line "inorder(...)", the function is paused and a new one is executed for the current value. That is how recursion works. Every new execution of the function considers that node to be the root and process the value. We can change the order of traversal by changing the order of the three lines as mentioned below in the code block.
+        In the code below, everytime we reach the line "inorder(...)", the function is paused and a new one is executed for the current value. That is how recursion works.
+        Every new execution of the function considers that node to be the root and process the value. 
+        We can change the order of traversal by changing the order of the three lines as mentioned below in the code block.
 
         It sounds slow and complex but actually takes O(n) time.
 
