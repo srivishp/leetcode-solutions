@@ -3,11 +3,11 @@ class Solution:
         """
         For this problem, we are trying to group anagrams by their alphabetical order.
         We shall be using a dict to create such groups
-        Example: strs = ["eat","tea","tan","ate","nat","bat"]
+        Example: strs = ["eat","tea","tan","ate","nat","bat","ant"]
         {
         "aet": ["tea", "ate", "eat"],
         "abt": ["bat"]
-        "ant": ["ant", "tan"]
+        "ant": ["ant", "tan", "nat"]
         }
         """
         # defaultdict is a class name from the collections import
